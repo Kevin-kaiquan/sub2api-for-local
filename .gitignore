@@ -1,0 +1,26 @@
+# This repo ships only the installer + helper scripts.
+# If you run the installer in-place, keep all generated/local state out of git.
+
+# Secrets & credentials (NEVER commit these)
+config/local-secrets.ps1
+config/credentials.txt
+config/pgpass.txt
+config/subscription.json
+config/mihomo-sub2api.yaml
+
+# Runtime binaries, data, logs, downloads, cloned source
+dist/
+runtime/
+data/
+logs/
+run/
+downloads/
+backups/
+sub2api/
+providers/
+
+# OS / editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp

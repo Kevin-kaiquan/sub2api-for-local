@@ -1,0 +1,49 @@
+NOTICE
+======
+
+This repository ("sub2api-for-local") is an UNOFFICIAL, community-made
+installer and set of helper scripts for the Sub2API project. It is not
+affiliated with, endorsed by, or sponsored by the Sub2API authors.
+
+Upstream project
+----------------
+  Name:     Sub2API
+  Source:   https://github.com/Wei-Shaw/sub2api
+  License:  GNU Lesser General Public License v3.0 (LGPL-3.0)
+
+With gratitude
+--------------
+Sincere thanks to the Sub2API authors and contributors for building and
+open-sourcing Sub2API. This helper exists only to make their work easier to
+install locally for newcomers. All credit for the Sub2API application itself
+belongs to its original authors.
+
+What this repository contains
+-----------------------------
+Only original works authored for this helper:
+  - install-sub2api.ps1            one-shot installer (interactive)
+  - start-mihomo-proxy.ps1         launches the subscription-based proxy
+  - start-sub2api.ps1              starts the local PostgreSQL + Redis + app
+  - stop-sub2api.ps1               stops the local stack
+  - status-sub2api.ps1             prints status
+  - update-sub2api.ps1             updates the app to the latest release
+  - Sub2API-Control.ps1            simple text menu wrapper
+  - tools/build_mihomo_from_subscription.py  parses a VPN subscription link
+
+What this repository does NOT contain
+-------------------------------------
+  - No Sub2API source code.
+  - No Sub2API compiled binaries.
+  - No third-party runtimes (PostgreSQL, Redis, Mihomo) are redistributed
+    here. The installer downloads each component from its official source at
+    run time, or copies a copy you already have locally.
+
+Third-party components downloaded at run time (each under its own license)
+--------------------------------------------------------------------------
+  - Sub2API             LGPL-3.0    https://github.com/Wei-Shaw/sub2api
+  - Mihomo (Clash.Meta) MIT         https://github.com/MetaCubeX/mihomo
+  - PostgreSQL          PostgreSQL  https://www.postgresql.org/
+  - Redis               (see redis.io / build source)  https://redis.io/
+
+If you are a maintainer of any referenced project and would like a change to
+this attribution, please open an issue.
